@@ -37,4 +37,3 @@ All advertisements are stored in `ads.json`.
 | `title` | `string` | Short title or label for the advertisement |
 | `page_url` | `string` | Destination URL when the ad is clicked |
 
-```
