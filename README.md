@@ -18,12 +18,12 @@ All advertisements are stored in `ads.json`.
       "[https://picsum.photos/id/238/600/400](https://picsum.photos/id/238/600/400)"
     ],
     "title": "Example",
-    "page_url": "[https://example.com](https://example.com)"
+    "page_url": "https://example.com"
   },
   {
     "image_url": "[https://placehold.co/600x400/181b20/38bdf8?text=Banner+Ad+2](https://placehold.co/600x400/181b20/38bdf8?text=Banner+Ad+2)",
     "title": "Second Example",
-    "page_url": "[https://example.com/2](https://example.com/2)"
+    "page_url": "https://example.com/2"
   }
 ]
 
