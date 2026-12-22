@@ -1,0 +1,12 @@
+[
+  {
+    "image_url": "https://picsum.photos/id/237/600/400",
+    "title": "Example",
+    "page_url": "https://example.com"
+  },
+  {
+    "image_url": "https://placehold.co/600x400/181b20/38bdf8?text=Banner+Ad+2",
+    "title": "Second Example",
+    "page_url": "https://example.com/2"
+  }
+]
